@@ -1,16 +1,18 @@
-A latest Spigot gradle kotlin starter template.  
+A recent Spigot Gradle Kotlin starter template.
 
 ## How to use the template
 ### Step 1
-Follow the instructions [here](https://github.com/katorlys/HelpCenter/wiki/Use-Templates), and come back after you finish them.
+Please follow the instructions provided [here](https://github.com/katorlys/HelpCenter/wiki/Use-Templates), and return upon completion.
 
 ### Step 2
-Replace all `ExampleProject` with your repository name, `exampleproject` with your lowercase repository name, `Katorly` with your Github name, and `katorly` with your Github username. Remember to replace the folders name as well.
+Replace all instances of `ExampleProject` with your repository name, `exampleproject` with your lowercase repository name, `Katorly` with your GitHub name, and `katorly` `katorlys` with your GitHub username. Ensure that you also rename the corresponding folders.
 
-After that, change `LICENSE` to the license you want to use.
+There are example codes for `examplecommand` with its permission `exampleproject.examplecommand`, and `ServerLoadEvent`. You may remove these examples if they are not required.
+
+Subsequently, replace the content in `LICENSE` file with the license you wish to use.
 
 ### Step 3
-Find out more instructions in the sidebar.
+Additional instructions can be found in the sidebar.
 
 ## Legal Notice
 This template repository is licensed under the MIT License.
